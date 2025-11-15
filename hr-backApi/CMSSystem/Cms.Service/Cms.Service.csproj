@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Cms.Entity\Cms.Entity.csproj" />
+    <ProjectReference Include="..\Cms.IRepository\Cms.IRepository.csproj" />
+    <ProjectReference Include="..\Cms.IService\Cms.IService.csproj" />
+    <ProjectReference Include="..\Cms.Repository\Cms.Repository.csproj" />
+  </ItemGroup>
+
+</Project>
